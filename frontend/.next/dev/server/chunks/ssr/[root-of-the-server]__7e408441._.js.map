@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 14, "column": 0}, "map": {"version":3,"sources":["file:///Users/vgupta/Documents/Personal_Coding/PurpleMint/frontend/app/page.tsx"],"sourcesContent":["import Link from 'next/link';\n\nexport default function Home_page() {\n  return (\n    <div className=\"grid\" style={{ gap: 24 }}>\n      <div className=\"card\">\n        <h1>Realtime Collaboration</h1>\n        <p>\n          Backend-powered collaborative workspace with role-based access,\n          realtime events, and async job execution.\n        </p>\n        <div style={{ display: 'flex', gap: 12 }}>\n          <Link href=\"/login\">Login</Link>\n          <Link href=\"/dashboard\">Dashboard</Link>\n        </div>\n      </div>\n    </div>\n  );\n}\n\n"],"names":[],"mappings":";;;;;AAAA;;;AAEe,SAAS;IACtB,qBACE,wSAAC;QAAI,WAAU;QAAO,OAAO;YAAE,KAAK;QAAG;kBACrC,cAAA,wSAAC;YAAI,WAAU;;8BACb,wSAAC;8BAAG;;;;;;8BACJ,wSAAC;8BAAE;;;;;;8BAIH,wSAAC;oBAAI,OAAO;wBAAE,SAAS;wBAAQ,KAAK;oBAAG;;sCACrC,wSAAC,oPAAI;4BAAC,MAAK;sCAAS;;;;;;sCACpB,wSAAC,oPAAI;4BAAC,MAAK;sCAAa;;;;;;;;;;;;;;;;;;;;;;;AAKlC"}}]
+}

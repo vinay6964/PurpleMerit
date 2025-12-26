@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///Users/vgupta/Documents/Personal_Coding/PurpleMint/frontend/app/layout.tsx"],"sourcesContent":["import './globals.css';\nimport type { ReactNode } from 'react';\n\nexport const metadata = {\n  title: 'PurpleMint Workspace',\n  description: 'Real-time collaborative workspace console'\n};\n\nexport default function Root_layout({ children }: { children: ReactNode }) {\n  return (\n    <html lang=\"en\">\n      <body>\n        <main style={{ padding: '28px', maxWidth: 1200, margin: '0 auto' }}>\n          {children}\n        </main>\n      </body>\n    </html>\n  );\n}\n\n"],"names":[],"mappings":";;;;;;;;;AAGO,MAAM,WAAW;IACtB,OAAO;IACP,aAAa;AACf;AAEe,SAAS,YAAY,EAAE,QAAQ,EAA2B;IACvE,qBACE,wSAAC;QAAK,MAAK;kBACT,cAAA,wSAAC;sBACC,cAAA,wSAAC;gBAAK,OAAO;oBAAE,SAAS;oBAAQ,UAAU;oBAAM,QAAQ;gBAAS;0BAC9D;;;;;;;;;;;;;;;;AAKX"}},
+    {"offset": {"line": 48, "column": 0}, "map": {"version":3,"sources":["file:///Users/vgupta/Documents/Personal_Coding/PurpleMint/frontend/node_modules/next/src/server/route-modules/app-page/vendored/rsc/react-jsx-dev-runtime.ts"],"sourcesContent":["module.exports = (\n  require('../../module.compiled') as typeof import('../../module.compiled')\n).vendored['react-rsc']!.ReactJsxDevRuntime\n"],"names":["module","exports","require","vendored","ReactJsxDevRuntime"],"mappings":"AAAAA,OAAOC,OAAO,GACZC,QAAQ,0KACRC,QAAQ,CAAC,YAAY,CAAEC,kBAAkB","ignoreList":[0]}}]
+}

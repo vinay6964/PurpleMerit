@@ -1,0 +1,79 @@
+version: '3.9'
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: purple_mint
+    ports:
+      - '5432:5432'
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+
+  mongo:
+    image: mongo:7
+    ports:
+      - '27017:27017'
+    volumes:
+      - mongo_data:/data/db
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - '6379:6379'
+
+  backend:
+    build: ./backend
+    environment:
+      PORT: 4000
+      API_PREFIX: /api/v1
+      POSTGRES_URL: postgres://postgres:postgres@postgres:5432/purple_mint
+      MONGO_URI: mongodb://mongo:27017/purple_mint_collab
+      REDIS_URL: redis://redis:6379
+      JWT_SECRET: dev_secret
+      REFRESH_SECRET: dev_refresh_secret
+      FEATURE_JOB_RETRY: 'true'
+      FEATURE_METRICS: 'true'
+      FEATURE_CACHE: 'true'
+    ports:
+      - '4000:4000'
+    depends_on:
+      - postgres
+      - mongo
+      - redis
+
+  worker:
+    build: ./backend
+    command: ["node", "dist/workers/job_worker.js"]
+    environment:
+      PORT: 4000
+      API_PREFIX: /api/v1
+      POSTGRES_URL: postgres://postgres:postgres@postgres:5432/purple_mint
+      MONGO_URI: mongodb://mongo:27017/purple_mint_collab
+      REDIS_URL: redis://redis:6379
+      JWT_SECRET: dev_secret
+      REFRESH_SECRET: dev_refresh_secret
+      FEATURE_JOB_RETRY: 'true'
+      FEATURE_METRICS: 'true'
+      FEATURE_CACHE: 'true'
+    depends_on:
+      - postgres
+      - mongo
+      - redis
+
+  frontend:
+    build: ./frontend
+    environment:
+      NEXT_PUBLIC_API_BASE: http://localhost:4000/api/v1
+      NEXT_PUBLIC_WS_BASE: http://localhost:4000
+    ports:
+      - '3000:3000'
+    depends_on:
+      - backend
+
+volumes:
+  pg_data:
+  mongo_data:
+

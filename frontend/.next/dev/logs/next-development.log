@@ -1,0 +1,35 @@
+[00:00:01.656] Server  LOG     
+[00:00:01.656] Server  LOG       We detected TypeScript in your project and reconfigured your tsconfig.json file for you.
+[00:00:01.656] Server  LOG       The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:
+
+[00:00:01.656] Server  LOG       	- incremental was set to true
+[00:00:01.656] Server  LOG       	- include was updated to add '.next/types/**/*.ts'
+[00:00:01.656] Server  LOG       	- include was updated to add '.next/dev/types/**/*.ts'
+[00:00:01.656] Server  LOG       	- plugins was updated to add { name: 'next' }
+[00:00:01.656] Server  LOG     
+[00:00:01.656] Server  LOG       The following mandatory changes were made to your tsconfig.json:
+
+[00:00:01.656] Server  LOG       	- jsx was set to react-jsx (next.js uses the React automatic runtime)
+[00:00:01.656] Server  LOG     
+[00:00:01.768] Server  LOG     ✓ Ready in 1522ms
+[00:00:13.058] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:38.584] Server  ERROR   ⨯ ReferenceError: localStorage is not defined
+[00:00:38.658] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:15:22.515] Server  ERROR   ⨯ ReferenceError: localStorage is not defined
+[00:15:22.584] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:15:53.079] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:16:08.264] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:17:43.461] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:17:59.803] Browser ERROR   unhandledRejection: TypeError: Failed to fetch
+[00:18:16.885] Browser ERROR   unhandledRejection: TypeError: Failed to fetch
+[00:18:31.010] Browser ERROR   unhandledRejection: TypeError: Failed to fetch
+[00:18:33.066] Browser ERROR   unhandledRejection: TypeError: Failed to fetch
+[00:18:33.876] Browser ERROR   unhandledRejection: TypeError: Failed to fetch
+[00:18:34.755] Browser ERROR   unhandledRejection: TypeError: Failed to fetch
+[00:18:34.886] Browser ERROR   unhandledRejection: TypeError: Failed to fetch
+[00:18:35.029] Browser ERROR   unhandledRejection: TypeError: Failed to fetch
+[00:18:35.722] Browser ERROR   unhandledRejection: TypeError: Failed to fetch
+[00:18:35.930] Browser ERROR   unhandledRejection: TypeError: Failed to fetch
+[00:18:36.735] Browser ERROR   unhandledRejection: TypeError: Failed to fetch
+[00:18:51.857] Browser ERROR   unhandledRejection: TypeError: Failed to fetch
+[00:18:59.256] Browser ERROR   unhandledRejection: TypeError: Failed to fetch
